@@ -16,36 +16,38 @@
 .contact .personal-link{color:#e0f1ed}.contact .personal-link:hover{color:white}.contact .personal-contact{font-size:15px;margin-top:9px}
 .links a[aria-current="page"]{color:var(--deep);font-weight:700}@media(max-width:580px){.nav{flex-wrap:wrap;gap:10px}.links{width:auto;overflow:visible;padding-top:0;gap:16px}}
 
-/* Lighter, warm editorial palette */
-:root{--ink:#203a3e;--muted:#42565a;--teal:#397579;--deep:#28595d;--paper:#fbfaf7;--line:#dce6e1;--pale:#eaf3ef;--white:#fff}
-header{background:rgba(251,250,247,.97)}
-.links{color:#42565a}
-.btn.primary:hover{background:#346e72}
-.filter{border-color:#c9dad4;background:#fff}
-.filter:hover:not(.active){background:#edf5f1}
-.project{background:#fff;border-color:#dce6e1}
-.project:hover{border-color:#a6c2ba;box-shadow:0 9px 25px #244e5409}
-.muted-section{background:#f0f5f1}
-.research-panel{background:#eef6f2;color:var(--ink);border:1px solid #d9e8e0;box-shadow:0 10px 32px #284d4110}
+/* Muted teal and soft sage — private color study */
+:root{--ink:#263e3d;--muted:#455a57;--teal:#37686d;--deep:#30585c;--paper:#fbfcfa;--line:#d8e2d7;--pale:#e5ede1;--white:#fff}
+::selection{background:#d0dfca}
+header{background:rgba(251,252,250,.97)}
+.links{color:var(--muted)}
+.mark{background:#477a80}
+.btn.primary,.contact .btn{background:#477a80;color:#fff;border-color:#477a80}
+.btn.primary:hover,.contact .btn:hover{background:var(--deep);color:#fff}
+.research-panel{background:#e9f1e6;color:var(--ink);border:1px solid #d4e2d0;box-shadow:0 12px 30px #254d3b0c}
+.research-panel.focus-panel{background:#dfeadc;border-color:#cdddc9}
 .research-panel:before{background:none}
 .research-panel h2{color:var(--ink)}
-.panel-top,.panel-bottom,.focus-topic{border-color:#cddfd7}
-.panel-top span,.panel-top small{color:var(--deep)}
+.panel-top,.panel-bottom,.focus-topic{border-color:#bfd0bd}
+.panel-top span,.panel-top small{color:#30585c}
 .panel-desc,.focus-topic p,.panel-bottom p,.axis{color:var(--muted)}
-.bar{background:#dfece6}
-.bar div{background:#79a8a5}
-.bar.best div{background:#397579}
+.bar{background:#d0dfcd}.bar div{background:#8baea9}.bar.best div{background:#477a80}
 .delta{color:var(--deep)}
-.contact{background:#eaf3ef;color:var(--ink);border-top:1px solid #d9e6df}
+.muted-section{background:#f1f5ef}
+.contact{background:#e1ebdd;color:var(--ink);border-top:1px solid #d3e1d0}
 .contact p,.contact .personal-contact{color:var(--muted)}
-.contact .eyebrow{color:var(--teal)}
-.contact .personal-link{color:var(--deep)}
+.contact .eyebrow,.contact .personal-link{color:var(--deep)}
 .contact .personal-link:hover{color:var(--teal)}
-.contact .btn{background:var(--deep);color:white;border-color:var(--deep)}
-.contact .btn:hover{background:#346e72}
-.featured-btn:hover{background:#eaf3ef}
-dialog{background:#fff}
-dialog::backdrop{background:#233f4166}
+.project,.filter{background:#fff}
+.filter{border-color:#cddaca}
+.filter.active{background:var(--deep);color:#fff}
+.filter:hover:not(.active){background:#edf3ea}
+.project:hover{border-color:#a3bba6}
+.featured-btn:hover{background:#e5ede1}
+.portrait{background:#dfeadc}
+dialog{background:#fcfdfb}
+dialog::backdrop{background:#243f4266}
+
 </style>
 </head>
 <body>
